@@ -1,0 +1,25 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@layer base {
+  :root {
+    /* EventVerse Neo-Glass Theme */
+    --color-primary: #0F172A;
+    /* Deep Midnight Blue */
+    --color-accent-purple: #7C3AED;
+    /* Electric Purple */
+    --color-accent-cyan: #06B6D4;
+    /* Cyan */
+    --color-accent-green: #10B981;
+    /* Neon Green */
+    --color-accent-pink: #EC4899;
+    /* Hot Pink */
+
+    --color-glass-surface: rgba(255, 255, 255, 0.1);
+    --color-glass-border: rgba(255, 255, 255, 0.2);
+
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #94A3B8;
+  }
+}
